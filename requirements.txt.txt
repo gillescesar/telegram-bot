@@ -1,6 +1,0 @@
-pyTelegramBotAPI
-requests
-openai-whisper
-SpeechRecognition
-pydub
-google-generativeai
